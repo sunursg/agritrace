@@ -1,0 +1,19 @@
+{
+  "name": "agritrace-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AgriTrace — Sistem Traceability Produk Pertanian Berbasis Web (Monorepo Backend & Frontend)",
+  "scripts": {
+    "install:all": "npm --prefix backend install && npm --prefix frontend install",
+    "db:migrate": "npm --prefix backend run prisma:migrate",
+    "db:seed": "npm --prefix backend run prisma:seed",
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build:frontend": "npm --prefix frontend run build",
+    "cy:open": "cypress open",
+    "cy:run": "cypress run"
+  },
+  "devDependencies": {
+    "cypress": "^16.5.1"
+  }
+}

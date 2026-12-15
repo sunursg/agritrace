@@ -1,0 +1,29 @@
+@import 'leaflet/dist/leaflet.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    min-width: 360px;
+  }
+
+  body {
+    min-width: 360px;
+    overflow-x: hidden;
+  }
+}
+
+/* Pastikan z-index Leaflet tidak menutupi navbar sticky atau modal dialog */
+.leaflet-container {
+  z-index: 10 !important;
+  font-family: 'Plus Jakarta Sans', system-ui, sans-serif !important;
+}
+
+.leaflet-pane,
+.leaflet-top,
+.leaflet-bottom {
+  z-index: 10 !important;
+}
